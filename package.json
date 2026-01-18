@@ -1,0 +1,26 @@
+{
+  "name": "torrent-web",
+  "version": "1.0.0",
+  "description": "Web-based torrent client for P2P file sharing",
+  "scripts": {
+    "server": "node server/index.js",
+    "dev": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "concurrently \"npm run server\" \"npm run dev\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.7.2",
+    "webtorrent": "^1.9.7"
+  },
+  "keywords": [
+    "torrent",
+    "p2p",
+    "webtorrent",
+    "file-sharing"
+  ],
+  "license": "MIT"
+}
